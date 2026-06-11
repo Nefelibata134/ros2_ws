@@ -13,6 +13,7 @@ setup(
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
         (os.path.join('share', package_name, 'launch'), glob('launch/*.launch.py')),
+
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -25,6 +26,9 @@ setup(
         'console_scripts': [
             'talker = my_first_pkg.talker:main',
             'listener = my_first_pkg.listener:main',
+            'add_two_ints_server = my_first_pkg.add_two_ints_server:main',  
+            'add_two_ints_client = my_first_pkg.add_two_ints_client:main',   
+
         ],
     },
 )
